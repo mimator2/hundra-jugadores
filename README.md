@@ -10,5 +10,6 @@ Web: https://mimator2.github.io/hundra-jugadores/
 | Alex Muñoz | https://mimator2.github.io/hundra-jugadores/alex-munoz/ |
 | Aleix Camarasa | https://mimator2.github.io/hundra-jugadores/aleix-camarasa/ |
 | Biel Baños | https://mimator2.github.io/hundra-jugadores/biel-banos/ |
+| Aran Pichel | https://mimator2.github.io/hundra-jugadores/aran-pichel/ |
 
 Cada carpeta contiene la página del jugador (`index.html`), su vídeo de acciones (si lo hay), la foto, los escudos y el CV en PDF.
