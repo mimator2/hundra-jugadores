@@ -12,5 +12,7 @@ Web: https://mimator2.github.io/hundra-jugadores/
 | Biel Baños | https://mimator2.github.io/hundra-jugadores/biel-banos/ |
 | Aran Pichel | https://mimator2.github.io/hundra-jugadores/aran-pichel/ |
 | Aaron Vidal | https://mimator2.github.io/hundra-jugadores/aaron-vidal/ |
+| Ignacio Barzola | https://mimator2.github.io/hundra-jugadores/ignacio-barzola/ |
+| Alex Estivill | https://mimator2.github.io/hundra-jugadores/alex-estivill/ |
 
 Cada carpeta contiene la página del jugador (`index.html`), su vídeo de acciones (si lo hay), la foto, los escudos y el CV en PDF.
