@@ -6,14 +6,14 @@ Web: https://mimator2.github.io/hundra-jugadores/
 
 | Jugador | Perfil |
 |---|---|
-| Biel Estruel | https://mimator2.github.io/hundra-jugadores/biel-estruel/ |
-| Alex Muñoz | https://mimator2.github.io/hundra-jugadores/alex-munoz/ |
-| Aleix Camarasa | https://mimator2.github.io/hundra-jugadores/aleix-camarasa/ |
-| Biel Baños | https://mimator2.github.io/hundra-jugadores/biel-banos/ |
-| Aran Pichel | https://mimator2.github.io/hundra-jugadores/aran-pichel/ |
 | Aaron Vidal | https://mimator2.github.io/hundra-jugadores/aaron-vidal/ |
-| Ignacio Barzola | https://mimator2.github.io/hundra-jugadores/ignacio-barzola/ |
+| Aleix Camarasa | https://mimator2.github.io/hundra-jugadores/aleix-camarasa/ |
 | Alex Estivill | https://mimator2.github.io/hundra-jugadores/alex-estivill/ |
+| Alex Muñoz | https://mimator2.github.io/hundra-jugadores/alex-munoz/ |
 | Andreu Díaz | https://mimator2.github.io/hundra-jugadores/andreu-diaz/ |
+| Aran Pichel | https://mimator2.github.io/hundra-jugadores/aran-pichel/ |
+| Biel Baños | https://mimator2.github.io/hundra-jugadores/biel-banos/ |
+| Biel Estruel | https://mimator2.github.io/hundra-jugadores/biel-estruel/ |
+| Ignacio Barzola | https://mimator2.github.io/hundra-jugadores/ignacio-barzola/ |
 
 Cada carpeta contiene la página del jugador (`index.html`), su vídeo de acciones (si lo hay), la foto, los escudos y el CV en PDF.
