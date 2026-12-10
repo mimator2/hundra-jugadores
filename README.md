@@ -15,5 +15,6 @@ Web: https://mimator2.github.io/hundra-jugadores/
 | Biel Baños | https://mimator2.github.io/hundra-jugadores/biel-banos/ |
 | Biel Estruel | https://mimator2.github.io/hundra-jugadores/biel-estruel/ |
 | Ignacio Barzola | https://mimator2.github.io/hundra-jugadores/ignacio-barzola/ |
+| Ilnar Rupérez | https://mimator2.github.io/hundra-jugadores/ilnar-ruperez/ |
 
 Cada carpeta contiene la página del jugador (`index.html`), su vídeo de acciones (si lo hay), la foto, los escudos y el CV en PDF.
