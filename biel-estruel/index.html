@@ -65,6 +65,14 @@
   .links a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;transition:background .2s}
   .links a:hover{background:var(--navy)}
   footer{margin-top:30px;color:var(--mute);font-size:12px;text-align:center;letter-spacing:.1em}
+  .pitches{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .pitch{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 16px 12px;text-align:center}
+  .pitch svg{width:100%;height:auto;display:block}
+  .pitch span{display:block;font-size:12px;letter-spacing:.16em;color:var(--mute);margin-top:10px;text-transform:uppercase}
+  .posinfo{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:22px 24px}
+  .posinfo small{color:var(--mute);font-size:11px;letter-spacing:.2em}
+  .posinfo b{font-family:'Bebas Neue';font-weight:400;font-size:40px;line-height:1;color:var(--sky);margin:6px 0}
+  .posinfo em{font-style:normal;color:var(--mute);font-size:14px}
   @media (max-width:760px){.hero{grid-template-columns:1fr}.photo{order:-1;aspect-ratio:4/4.4}.chips{grid-template-columns:repeat(2,1fr)}.strengths{grid-template-columns:1fr 1fr}.t{grid-template-columns:60px 1fr}.t .season{grid-column:2;justify-self:start}.crest{width:60px;height:60px}.tl::before{left:37px}.contact{grid-template-columns:1fr}}
   @media (max-width:440px){.strengths{grid-template-columns:1fr}}
 </style>
@@ -117,6 +125,18 @@
       <div class="s"><i>05</i><h3>Capacidad de reacción</h3><p>Recupera la posición y orienta al delantero hacia fuera.</p></div>
       <div class="s"><i>06</i><h3>Versatilidad táctica</h3><p>Central del trío en línea de 3 y central en línea de 4.</p></div>
     </div>
+  </section>
+
+  <section>
+    <h2>Posición</h2>
+    <div class="pitches">
+        <div class="pitch"><svg viewBox="0 22 100 40"><g fill="none" stroke="#2b4b6a" stroke-width=".8"><rect x="2" y="2" width="96" height="58" rx="2"/><line x1="2" y1="31" x2="98" y2="31" stroke-opacity="0"/><rect x="30" y="44" width="40" height="16"/><rect x="41" y="54" width="18" height="6"/><path d="M38 2 a12 12 0 0 0 24 0"/></g>
+          <g fill="#2b4b6a"><circle cx="24" cy="40" r="3.4"/><circle cx="76" cy="40" r="3.4"/></g>
+          <circle cx="50" cy="42" r="7" fill="#8cc0ef" fill-opacity=".18"/><circle cx="50" cy="42" r="4" fill="#8cc0ef"/><text x="50" y="43.6" font-size="4.4" text-anchor="middle" fill="#0e0e0e" font-family="Bebas Neue">4</text></svg><span>CENTRAL · LÍNEA DE 3</span></div>
+        <div class="pitch"><svg viewBox="0 22 100 40"><g fill="none" stroke="#2b4b6a" stroke-width=".8"><rect x="2" y="2" width="96" height="58" rx="2"/><rect x="30" y="44" width="40" height="16"/><rect x="41" y="54" width="18" height="6"/><path d="M38 2 a12 12 0 0 0 24 0"/></g>
+          <g fill="#2b4b6a"><circle cx="13" cy="36" r="3.4"/><circle cx="62" cy="41" r="3.4"/><circle cx="87" cy="36" r="3.4"/></g>
+          <circle cx="38" cy="41" r="7" fill="#8cc0ef" fill-opacity=".18"/><circle cx="38" cy="41" r="4" fill="#8cc0ef"/><text x="38" y="42.6" font-size="4.4" text-anchor="middle" fill="#0e0e0e" font-family="Bebas Neue">4</text></svg><span>CENTRAL · LÍNEA DE 4</span></div>
+      </div>
   </section>
 
   <section>

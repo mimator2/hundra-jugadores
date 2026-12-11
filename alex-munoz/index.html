@@ -66,6 +66,14 @@
   .links a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;transition:background .2s}
   .links a:hover{background:var(--navy)}
   footer{margin-top:30px;color:var(--mute);font-size:12px;text-align:center;letter-spacing:.1em}
+  .pitches{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .pitch{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 16px 12px;text-align:center}
+  .pitch svg{width:100%;height:auto;display:block}
+  .pitch span{display:block;font-size:12px;letter-spacing:.16em;color:var(--mute);margin-top:10px;text-transform:uppercase}
+  .posinfo{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:22px 24px}
+  .posinfo small{color:var(--mute);font-size:11px;letter-spacing:.2em}
+  .posinfo b{font-family:'Bebas Neue';font-weight:400;font-size:40px;line-height:1;color:var(--sky);margin:6px 0}
+  .posinfo em{font-style:normal;color:var(--mute);font-size:14px}
   @media (max-width:760px){.hero{grid-template-columns:1fr}.photo{order:-1;aspect-ratio:4/4.4}.chips{grid-template-columns:repeat(2,1fr)}.strengths{grid-template-columns:1fr 1fr}.t{grid-template-columns:60px 1fr}.t .season{grid-column:2;justify-self:start}.crest{width:60px;height:60px}.tl::before{left:37px}.contact{grid-template-columns:1fr}}
   @media (max-width:440px){.strengths{grid-template-columns:1fr}}
 </style>
@@ -117,6 +125,16 @@
       <div class="s"><i>04</i><h3>Calidad en el pase</h3><p>Asocia con criterio y genera ocasiones para sus compañeros.</p></div>
       <div class="s"><i>05</i><h3>Profundidad por banda</h3><p>Ataca el espacio y estira al rival a lo ancho del campo.</p></div>
     </div>
+  </section>
+
+  <section>
+    <h2>Posición</h2>
+    <div class="pitches">
+        <div class="pitch"><svg viewBox="0 0 100 64"><g fill="none" stroke="#2b4b6a" stroke-width=".8"><rect x="2" y="2" width="96" height="60" rx="2"/><line x1="50" y1="2" x2="50" y2="62"/><circle cx="50" cy="32" r="8"/><rect x="2" y="17" width="14" height="30"/><rect x="2" y="25" width="5" height="14"/><rect x="84" y="17" width="14" height="30"/><rect x="93" y="25" width="5" height="14"/></g>
+          <path d="M60 58 h14 m-3 -2 l3 2 l-3 2" stroke="#3d6385" stroke-width=".8" fill="none"/>
+          <circle cx="72" cy="12" r="10" fill="#8cc0ef" fill-opacity=".18"/><circle cx="72" cy="12" r="5" fill="#8cc0ef"/></svg><span>EXTREMO IZQUIERDO · EI</span></div>
+        <div class="pitch posinfo"><small>DEMARCACIÓN</small><b>EXTREMO IZQUIERDO</b><em>EI · Pie zurdo</em></div>
+      </div>
   </section>
 
   <section>
